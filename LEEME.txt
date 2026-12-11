@@ -1,0 +1,53 @@
+MI RUTA: app de ventas para vendedores que visitan farmacias
+=============================================================
+© 2026 Abner Santana Viera. Todos los derechos reservados.
+
+Mi Ruta es un programa propietario. Este repositorio es solo la versión publicada de la app:
+no es de código abierto y no da permiso para copiar, modificar, hospedar ni redistribuir el código
+(ver LICENSE). Las copias de la app fuera de su dirección oficial no funcionan.
+
+Dirección oficial: https://abnerviera.github.io/mi-ruta/
+
+
+Qué hace
+- Hoy: planificar la ruta del día por pueblos, numerar las farmacias en el orden de visita y guardar rutas.
+- Visita: gestiones, con quién habló, inventario, competencia, venta, término de pago y fecha de cobro.
+- Venta rápida (marcar productos y el total de la orden de la compañía) o detallada (cantidad y precio).
+- Pedidos por teléfono, que no cuentan como visita.
+- Farmacias de cadena: se registran, pero sus ventas no cuentan en la meta ni en la comisión.
+- Cobros: créditos al día, por vencer y morosos.
+- Días sin ruta, marcados en rojo en el calendario de la app.
+- Resumen, comisión, proyección del mes y reporte del día para email, Excel o PDF.
+
+
+Términos de uso
+---------------
+La primera vez que se abre (y cada vez que los Términos cambien), la app pide leer y aceptar los
+Términos de uso. Sin aceptarlos no se puede usar, pero los datos siguen guardados en el iPad y se puede
+guardar un respaldo desde esa misma pantalla. En Ajustes > Términos de uso se ven la fecha y hora
+en que se aceptaron y el texto completo.
+
+
+Instalar en el iPad
+-------------------
+  a. En el iPad, abre la dirección oficial en Safari.
+  b. Toca el botón Compartir y luego "Añadir a pantalla de inicio".
+  c. Abre la app SIEMPRE desde ese ícono (no desde Safari).
+  d. Lee y acepta los Términos de uso.
+  e. Si hay un archivo de datos iniciales o un respaldo, toca "Cargar archivo". Si no, escribe el nombre
+     y añade las farmacias a mano (la app sugiere los 78 municipios de Puerto Rico).
+Después de esto funciona sin internet. Cada iPad guarda sus propios datos: nadie ve los de otro.
+
+
+Cuidar los datos
+----------------
+- Los datos se guardan solo dentro del ícono de Mi Ruta en ese iPad. Si se borra el ícono, se borran los datos.
+- Una vez por semana: Ajustes > Guardar respaldo, y guardarlo en Archivos o enviarlo por email.
+- Para pasar todo a otro iPad: instalar la app y usar Ajustes > Restaurar respaldo.
+
+
+Actualizaciones
+---------------
+Cuando se abre la app con internet ya sale la versión nueva. Si la app estaba abierta, se recarga sola;
+si está a mitad de una visita, espera a que se guarde. En Ajustes hay un botón "Buscar actualización"
+y al final se ve el número de versión.

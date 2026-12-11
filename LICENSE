@@ -1,0 +1,29 @@
+Mi Ruta
+Copyright © 2026 Abner Santana Viera. Todos los derechos reservados.
+
+Este repositorio NO es de código abierto. Mi Ruta es un programa propietario
+protegido por las leyes de derechos de autor de los Estados Unidos y de Puerto Rico.
+
+Que el repositorio se pueda ver en público no concede ningún permiso. Sin
+autorización escrita del titular, se prohíbe:
+
+  a. copiar, descargar o reproducir el código, en todo o en parte;
+  b. modificarlo, traducirlo, descompilarlo, desofuscarlo o aplicarle ingeniería
+     inversa, o crear obras basadas en él;
+  c. publicarlo, hospedarlo, distribuirlo, venderlo, alquilarlo o sublicenciarlo;
+  d. eludir o desactivar sus medidas de protección;
+  e. quitar o cambiar los avisos de derechos de autor.
+
+El uso de la aplicación se rige por los Términos de uso de Mi Ruta, que se
+aceptan dentro de la app y se pueden leer en Ajustes > Términos de uso.
+
+Para permisos o licencias, comunícate con Abner Santana Viera.
+
+Componentes de terceros (se rigen por sus propias licencias):
+  - SheetJS Community Edition (xlsx.full.min.js), Licencia Apache 2.0,
+    https://www.apache.org/licenses/LICENSE-2.0
+  - Public Sans, SIL Open Font License 1.1 (fonts/LICENSE-public-sans.txt)
+  - Barlow, SIL Open Font License 1.1 (fonts/LICENSE-barlow-condensed.txt)
+
+All rights reserved. This is proprietary software, not open source. No license
+is granted to copy, modify, host or redistribute it.
